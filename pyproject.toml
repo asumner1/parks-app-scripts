@@ -4,11 +4,11 @@ version = "0.1.0"
 requires-python = ">=3.13,<3.14"
 dependencies = [
     "beautifulsoup4",
-    "geopy",
-    "lxml",
+    "geopy>=2.5.0",
+    "lxml>=6.1.0",
     "openai",
     "pandas",
-    "python-dotenv",
-    "requests",
+    "python-dotenv>=1.2.2",
+    "requests>=2.33.0",
     "tiktoken",
 ]
